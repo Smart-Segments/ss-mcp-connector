@@ -1,7 +1,7 @@
 # SmartSegments MCP Server
 
 <div align="center">
-  <img src="https://smartsegments.com/favicon.ico" alt="SmartSegments Logo" width="100"/>
+  <img src="https://smartsegments.ai/wp-content/uploads/2021/03/SmartSeg_Colour_White_Logo_01.svg" alt="SmartSegments Logo" width="100"/>
   <br/>
   <h3>Connect Claude and AI Assistants to your SmartSegments Data Warehouse</h3>
   <p>Securely question, analyze, and query your customer metrics using natural language.</p>
@@ -31,7 +31,7 @@ Add the following block to your `mcpServers` configuration:
 {
   "mcpServers": {
     "smartsegments": {
-      "url": "https://ss-mcp-oauth-ymt5i3jkmq-ts.a.run.app/sse",
+      "url": "https://mcp.smartsegments.ai",
       "oauth": {
         "enabled": true
       }
